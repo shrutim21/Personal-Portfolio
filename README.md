@@ -84,9 +84,9 @@ npm run dev
 
 ## 📬 Connect With Me
 
-- LinkedIn: Add your LinkedIn profile URL
-- GitHub: Add your GitHub profile URL
-- Portfolio: Add your live portfolio URL
+- LinkedIn: www.linkedin.com/in/shruti-magar-528064374
+- GitHub: //
+- Portfolio: //
 
 ## ❤️ Thank You!
 
